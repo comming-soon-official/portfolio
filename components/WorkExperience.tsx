@@ -21,7 +21,7 @@ const workExperienceData: WorkExperienceItem[] = [
     startDate: 'August 2025',
     endDate: 'Present',
     companyName: 'Bahi Khata',
-    jobTitle: 'Full-Stack Engineer (SDE II)',
+    jobTitle: 'Full-Stack Engineer (SDE III)',
     location: 'Kanpur, UP',
     occupation: 'Full-time',
     companyLink: 'https://bahikhata.org',
