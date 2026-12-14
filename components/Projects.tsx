@@ -8,6 +8,25 @@ import Safari from './ui/safari';
 
 const projectsData = [
   {
+    title: 'LiveHint.ai',
+    description:
+      'An AI job-seeker toolkit built at CyberKrypts: a desktop interview companion for macOS and Windows that gives live answers in a window hidden from screen share, a Lazy Apply extension that fills applications on LinkedIn, Naukri and Indeed, and mock interviews.',
+    link: 'https://www.livehint.ai',
+    code: 'private',
+    imageSrc: '/images/livehint.png',
+    technologies: [
+      'Electron',
+      'WXT Extension',
+      'Next.js',
+      'TypeScript',
+      'Express',
+      'Drizzle',
+      'PostgreSQL',
+      'Tailwind CSS',
+      'Coolify',
+    ],
+  },
+  {
     title: 'Lead Scope',
     description:
       'Instantly analyze companies and personalize your emails to convert prospects into real opportunities.',
@@ -19,7 +38,7 @@ const projectsData = [
   {
     title: 'WatchWithMe',
     description:
-      'Collaborated and build a synchronized video watching platform that allows users to watch content together in real-time with video/audio chat capabilities.',
+      'Co-built a synchronized watch-party platform with real-time video/audio chat. Grew to 7,000+ users globally, including paying subscribers.',
     link: 'https://watchwithme.in',
     code: 'private',
     imageSrc: '/images/watchwithme.png',
@@ -65,7 +84,7 @@ const projectsData = [
   {
     title: 'IFA Advisor Dashboard',
     description:
-      'Developed an Advisor Panel from scratch with investor onboarding, AUM tracking, and Client portfolio management features',
+      'Built the IFA Advisor Panel at Bahi Khata from scratch: investor onboarding, investment execution, AUM tracking and client portfolio management.',
     link: 'https://ifa.bahikhata.org',
     code: 'private',
     imageSrc: '/images/ifa_dashboard.png',

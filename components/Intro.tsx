@@ -30,10 +30,12 @@ export default function Intro() {
           </p>
         </div>
         <p className="text-base text-gray-800 dark:text-gray-300">
-          Full-stack Engineer with 4+ years of experience building scalable web, mobile, and
-          cloud-based applications. Currently leading fintech solution, focusing on development,
-          security, and user experience. Skilled in system design, DevOps, and cloud-native
-          architectures, with a proven record of delivering SaaS, and AI/ML solutions.
+          Full-stack engineer with 5+ years of experience across fintech, AI/ML infrastructure, and
+          consumer products. Currently building core lending systems at Bahi Khata, including LOS
+          &amp; LMS integrations, multi-bureau credit risk analysis, and payment collections with UPI
+          AutoPay and E-NACH. Strong foundation in cloud architecture, payments, and applied
+          security, and co-founder of CyberKrypts, where we ship products like LiveHint.ai and
+          WatchWithMe to real users.
         </p>
       </div>
     </div>

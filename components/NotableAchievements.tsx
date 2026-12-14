@@ -16,7 +16,7 @@ const achievements = [
     icon: <Award className="w-6 h-6" />,
     title: 'Live Bug Bounty Instructor',
     description:
-      'Delivered live bug bounty lectures to over 1,000 students, covering key vulnerability detection and reporting techniques (2020).',
+      'Delivered live bug bounty / offensive security training to 500+ students, covering key vulnerability detection and reporting techniques (2020).',
   },
   {
     icon: <Trophy className="w-6 h-6" />,

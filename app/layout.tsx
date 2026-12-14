@@ -8,7 +8,7 @@ const inter = Inter({ subsets: ['latin'] });
 export const metadata = {
   title: 'Himal - Full Stack Developer | React, Node.js, AI/ML Integration',
   description:
-    'Himal is a passionate Full Stack Developer with 4+ years of experience in React, Node.js, and AI/ML integration. Building innovative solutions for startups and enterprises.',
+    'Himal is a passionate Full Stack Developer with 5+ years of experience in React, Node.js, and AI/ML integration. Building innovative solutions for startups and enterprises.',
   keywords: [
     'Full Stack Developer',
     'React Developer',
@@ -27,6 +27,9 @@ export const metadata = {
     'Mobile App Development',
     'React Native',
     'Next.js',
+    'Fintech',
+    'Lending Infrastructure',
+    'LiveHint',
   ],
   authors: [{ name: 'Himal' }],
   creator: 'Himal',
@@ -48,7 +51,7 @@ export const metadata = {
     url: 'https://heyhimal.me',
     title: 'Himal - Full Stack Developer | React, Node.js, AI/ML Integration',
     description:
-      'Passionate Full Stack Developer with 4+ years of experience building innovative solutions. Specialized in React, Node.js, and AI/ML integration.',
+      'Passionate Full Stack Developer with 5+ years of experience building innovative solutions. Specialized in React, Node.js, and AI/ML integration.',
     siteName: 'Himal Portfolio',
     images: [
       {
@@ -63,7 +66,7 @@ export const metadata = {
     card: 'summary_large_image',
     title: 'Himal - Full Stack Developer | React, Node.js, AI/ML Integration',
     description:
-      'Passionate Full Stack Developer with 4+ years of experience building innovative solutions.',
+      'Passionate Full Stack Developer with 5+ years of experience building innovative solutions.',
     creator: '@commingsoon9626',
     images: ['/images/og-image.jpg'],
   },
@@ -81,12 +84,12 @@ const jsonLd = {
   name: 'Himal',
   jobTitle: 'Full Stack Developer',
   description:
-    'Passionate Full Stack Developer with 4+ years of experience in React, Node.js, and AI/ML integration.',
+    'Passionate Full Stack Developer with 5+ years of experience in React, Node.js, and AI/ML integration.',
   url: 'https://himal-portfolio.vercel.app',
   email: 'himal9626@gmail.com',
   sameAs: [
     'https://github.com/comming-soon-official',
-    'https://www.linkedin.com/in/himal-b-180b701a5/',
+    'https://www.linkedin.com/in/heyhimal/',
     'https://x.com/commingsoon9626',
     'https://www.instagram.com/himal_official/',
   ],
@@ -102,21 +105,18 @@ const jsonLd = {
     'BigBlueButton',
     'Next.js',
     'React Native',
+    'Fintech',
+    'Lending Infrastructure',
   ],
   worksFor: [
     {
       '@type': 'Organization',
-      name: 'Octacomm',
-      url: 'https://octacomm.com',
+      name: 'Bahi Khata',
+      url: 'https://bahikhata.org',
     },
     {
       '@type': 'Organization',
-      name: 'TESTAING',
-      url: 'https://testaing.com',
-    },
-    {
-      '@type': 'Organization',
-      name: 'Cyberkrypts',
+      name: 'CyberKrypts',
       url: 'https://cyberkrypts.dev',
     },
   ],

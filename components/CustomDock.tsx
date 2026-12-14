@@ -57,7 +57,7 @@ const DATA = {
       },
       LinkedIn: {
         name: 'LinkedIn',
-        url: 'https://www.linkedin.com/in/himal-b-180b701a5/',
+        url: 'https://www.linkedin.com/in/heyhimal/',
         icon: Icons.linkedin,
       },
       Twitter: {
@@ -72,7 +72,7 @@ const DATA = {
       },
       DOwnload: {
         name: 'Download Resume',
-        url: '/images/Himal_Resume_2025.pdf',
+        url: '/images/Himal_Resume.pdf',
         icon: Download,
       },
     },
